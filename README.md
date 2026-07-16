@@ -18,21 +18,29 @@ We designed Prisma using a user-centred approach that combines AI with evidence-
 The application follows a plant-growth journey to simplify data collection, while the AI analyses multiple risk factors—including biological sex, reproductive life stage, ethnicity, environmental exposure, housing, lifestyle and local climate—to generate personalised recommendations. The platform is designed to support both web and mobile experiences with notification capabilities for changing climate conditions.
 
 **Challenges we ran into**
+
+
 One of our biggest challenges was balancing scientific accuracy with an intuitive user experience. Climate-health relationships are highly interconnected, requiring us to combine environmental hazards, health research and social factors without overwhelming users.
 
 Another challenge was ensuring the platform remained inclusive by accounting for different life stages, demographic backgrounds and environmental contexts while maintaining strict privacy and data protection standards. Translating complex policy and research into simple, actionable recommendations also required careful design.
 
-Accomplishments that we're proud of
+**Accomplishments that we're proud of**
+
+
 We're proud of creating a solution that brings together climate science, public health and AI into a single personalised platform. Rather than focusing only on environmental risks, Prisma recognises that health outcomes are shaped by biological, social and environmental factors simultaneously.
 
 The plant-growth experience transforms a traditional questionnaire into an engaging journey, encouraging users to complete assessments while visualising their progress. We're also proud that privacy, accessibility and inclusivity were considered from the beginning rather than added later.
 
 **What we learned**
+
+
 Building Prisma reinforced the importance of interdisciplinary thinking. Effective climate adaptation requires collaboration between healthcare, environmental science, technology and policy.
 
 We also learned that personalised communication is essential. Presenting complex health and climate information in an engaging, visual and easy-to-understand format can significantly improve user engagement and awareness. Finally, we recognised the critical need for sex-disaggregated health research and equitable AI systems that better represent diverse populations.
 
 **What's next for Prisma**
+
+
 Our next step is to integrate real-time environmental and health datasets, including weather alerts, flood monitoring and air quality data, to provide dynamic risk assessments. We also plan to incorporate wearable device integration, longitudinal health tracking and predictive AI models that adapt recommendations as conditions change.
 
 Future versions will support healthcare providers, researchers and local authorities with anonymised population-level insights while maintaining individual privacy. Ultimately, Prisma aims to become a trusted climate-health companion that empowers individuals, supports preventative healthcare and strengthens community resilience in a changing climate.
